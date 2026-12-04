@@ -410,7 +410,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Áudio",
     "name": "AirPods 4",
     "specs": "Estojo USB-C",
-    "price": 756,
+    "price": 909,
     "from": false,
     "options": "Branco",
     "image": "./catalog/airpods.webp",
@@ -422,7 +422,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Áudio",
     "name": "AirPods 4 ANC",
     "specs": "Cancelamento ativo de ruído",
-    "price": 1111,
+    "price": 1151,
     "from": false,
     "options": "Branco",
     "image": "./catalog/airpods.webp",
@@ -434,7 +434,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Áudio",
     "name": "AirPods Pro 3",
     "specs": "USB-C",
-    "price": 1616,
+    "price": 1515,
     "from": false,
     "options": "Branco",
     "image": "./catalog/airpods.webp",
@@ -446,7 +446,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Áudio",
     "name": "AirPods 5",
     "specs": "Estojo padrão",
-    "price": 1010,
+    "price": 1070,
     "from": false,
     "options": "Branco",
     "image": "./catalog/airpods.webp",
@@ -458,7 +458,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Áudio",
     "name": "AirPods 5 Wireless",
     "specs": "Estojo com recarga sem fio",
-    "price": 1212,
+    "price": 1201,
     "from": false,
     "options": "Branco",
     "image": "./catalog/airpods.webp",
@@ -470,9 +470,9 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Áudio",
     "name": "AirPods Max USB-C",
     "specs": "Headphone over-ear",
-    "price": 3281,
+    "price": 3383,
     "from": true,
-    "options": "Azul · Roxo · Laranja · Starlight · Midnight",
+    "options": "Laranja · Starlight · Midnight",
     "image": "./catalog/airpods.webp",
     "details": "",
     "badge": ""
@@ -482,9 +482,9 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Áudio",
     "name": "AirPods Max USB-C 2",
     "specs": "Edição 2026",
-    "price": 2978,
+    "price": 2979,
     "from": true,
-    "options": "Laranja · Roxo · Azul · Starlight · Midnight",
+    "options": "Laranja · Roxo · Starlight · Midnight",
     "image": "./catalog/airpods.webp",
     "details": "Consulte a cor disponível",
     "badge": "2026"
@@ -494,7 +494,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Acessórios",
     "name": "Apple Pencil USB-C",
     "specs": "Caneta para iPad",
-    "price": 655,
+    "price": 636,
     "from": false,
     "options": "Branco",
     "image": "./catalog/mac.webp",
@@ -506,7 +506,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Acessórios",
     "name": "Apple Pencil Pro",
     "specs": "Caneta profissional para iPad",
-    "price": 848,
+    "price": 857,
     "from": false,
     "options": "Branco",
     "image": "./catalog/mac.webp",
@@ -554,7 +554,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Acessórios",
     "name": "Magic Mouse 3 USB-C",
     "specs": "Mouse Apple",
-    "price": 676,
+    "price": 636,
     "from": true,
     "options": "Branco · Preto",
     "image": "./catalog/mac.webp",
@@ -566,8 +566,8 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Acessórios",
     "name": "Magic Trackpad",
     "specs": "Trackpad Apple",
-    "price": 1362,
-    "from": false,
+    "price": 1262,
+    "from": true,
     "options": "Preto · Branco",
     "image": "./catalog/mac.webp",
     "details": "",
@@ -578,9 +578,9 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Acessórios",
     "name": "Magic Keyboard para iPad Pro",
     "specs": "M4 e M5 · 11 polegadas",
-    "price": 3079,
+    "price": 2828,
     "from": false,
-    "options": "Branco · Preto",
+    "options": "Cinza-espacial",
     "image": "./catalog/mac.webp",
     "details": "",
     "badge": ""
@@ -595,16 +595,17 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Branco · Preto",
     "image": "./catalog/mac.webp",
     "details": "",
-    "badge": ""
+    "badge": "",
+    "unavailable": true
   },
   {
     "id": "magic-keyboard-para-ipad-air-m3-e-m4-11-polegadas-607",
     "category": "Acessórios",
     "name": "Magic Keyboard para iPad Air",
     "specs": "M3 e M4 · 11 polegadas",
-    "price": 3079,
+    "price": 2575,
     "from": false,
-    "options": "Branco · Preto",
+    "options": "Branco",
     "image": "./catalog/mac.webp",
     "details": "",
     "badge": ""
@@ -686,7 +687,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Apple Watch",
     "name": "Apple Watch SE 3",
     "specs": "40 mm · GPS",
-    "price": 1717,
+    "price": 1818,
     "from": true,
     "options": "Midnight · Starlight",
     "image": "./catalog/watch.webp",
@@ -698,7 +699,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Apple Watch",
     "name": "Apple Watch SE 3",
     "specs": "44 mm · GPS",
-    "price": 1919,
+    "price": 1958,
     "from": true,
     "options": "Starlight · Midnight",
     "image": "./catalog/watch.webp",
@@ -710,9 +711,9 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Apple Watch",
     "name": "Apple Watch Series 11",
     "specs": "42 mm · GPS",
-    "price": 2776,
+    "price": 2373,
     "from": false,
-    "options": "Rosa · Jet Black · Cinza · Prateado",
+    "options": "Rosa",
     "image": "./catalog/watch.webp",
     "details": "",
     "badge": ""
@@ -723,8 +724,8 @@ export const catalogProducts: CatalogProduct[] = [
     "name": "Apple Watch Series 11",
     "specs": "46 mm · GPS",
     "price": 2575,
-    "from": true,
-    "options": "Rosa · Jet Black · Cinza · Prateado",
+    "from": false,
+    "options": "Rosa",
     "image": "./catalog/watch.webp",
     "details": "",
     "badge": ""
@@ -746,7 +747,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Apple Watch",
     "name": "Apple Watch Series 12",
     "specs": "46 mm · GPS",
-    "price": 3079,
+    "price": 3030,
     "from": false,
     "options": "Jet Black · Dark Bronze · Light Gold · Cinza",
     "image": "./catalog/watch.webp",
@@ -758,7 +759,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Apple Watch",
     "name": "Apple Watch Ultra 4",
     "specs": "GPS + Cellular",
-    "price": 5402,
+    "price": 5454,
     "from": true,
     "options": "Preto · Natural",
     "image": "./catalog/watch.webp",
@@ -787,14 +788,15 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Preto",
     "image": "./catalog/watch.webp",
     "details": "Pulseira milanesa",
-    "badge": "Ultra"
+    "badge": "Ultra",
+    "unavailable": true
   },
   {
     "id": "ipad-a16-128-gb-wi-fi-63",
     "category": "iPad",
     "name": "iPad A16",
     "specs": "128 GB · Wi‑Fi",
-    "price": 3079,
+    "price": 3080,
     "from": true,
     "options": "Azul · Rosa · Branco · Prateado · Amarelo",
     "image": "./catalog/ipad.webp",
@@ -806,9 +808,9 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPad",
     "name": "iPad A16",
     "specs": "256 GB · Wi‑Fi",
-    "price": 4040,
+    "price": 3989,
     "from": true,
-    "options": "Rosa · Azul · Branco · Prateado",
+    "options": "Azul · Prateado",
     "image": "./catalog/ipad.webp",
     "details": "Novo e lacrado",
     "badge": "Lacrado"
@@ -818,13 +820,12 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPad",
     "name": "iPad mini A17",
     "specs": "128 GB · Wi‑Fi",
-    "price": 4089,
+    "price": 4393,
     "from": false,
-    "options": "Cinza-espacial · Starlight · Roxo · Azul",
+    "options": "Roxo",
     "image": "./catalog/ipad.webp",
     "details": "",
-    "badge": "",
-    "unavailable": true
+    "badge": ""
   },
   {
     "id": "ipad-air-m3-128-gb-11-polegadas-wi-fi-66",
@@ -836,7 +837,8 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Preto · Azul · Starlight · Roxo",
     "image": "./catalog/ipad.webp",
     "details": "",
-    "badge": ""
+    "badge": "",
+    "unavailable": true
   },
   {
     "id": "ipad-air-m3-128-gb-13-polegadas-wi-fi-67",
@@ -848,7 +850,8 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Preto",
     "image": "./catalog/ipad.webp",
     "details": "Novo e lacrado",
-    "badge": "Lacrado"
+    "badge": "Lacrado",
+    "unavailable": true
   },
   {
     "id": "ipad-air-m4-128-gb-11-polegadas-wi-fi-68",
@@ -857,7 +860,7 @@ export const catalogProducts: CatalogProduct[] = [
     "specs": "128 GB · 11 polegadas · Wi‑Fi",
     "price": 5151,
     "from": true,
-    "options": "Roxo · Azul · Cinza-espacial · Preto · Starlight",
+    "options": "Roxo · Azul · Cinza-espacial",
     "image": "./catalog/ipad.webp",
     "details": "Novo e lacrado",
     "badge": "Lacrado"
@@ -872,7 +875,8 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Preto · Roxo · Starlight · Azul",
     "image": "./catalog/ipad.webp",
     "details": "Novo e lacrado",
-    "badge": "Lacrado"
+    "badge": "Lacrado",
+    "unavailable": true
   },
   {
     "id": "ipad-air-m4-128-gb-13-polegadas-wi-fi-70",
@@ -884,7 +888,8 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Cinza-espacial · Starlight · Preto · Roxo · Azul",
     "image": "./catalog/ipad.webp",
     "details": "Novo e lacrado",
-    "badge": "Lacrado"
+    "badge": "Lacrado",
+    "unavailable": true
   },
   {
     "id": "ipad-air-m4-128-gb-13-polegadas-wi-fi-cellular-71",
@@ -896,7 +901,8 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Preto",
     "image": "./catalog/ipad.webp",
     "details": "",
-    "badge": ""
+    "badge": "",
+    "unavailable": true
   },
   {
     "id": "ipad-air-m4-256-gb-13-polegadas-wi-fi-72",
@@ -908,14 +914,15 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Starlight · Preto · Roxo · Azul",
     "image": "./catalog/ipad.webp",
     "details": "",
-    "badge": ""
+    "badge": "",
+    "unavailable": true
   },
   {
     "id": "ipad-pro-m5-256-gb-11-polegadas-wi-fi-73",
     "category": "iPad",
     "name": "iPad Pro M5",
     "specs": "256 GB · 11 polegadas · Wi‑Fi",
-    "price": 7725,
+    "price": 7676,
     "from": true,
     "options": "Space Black · Prateado",
     "image": "./catalog/ipad.webp",
@@ -927,7 +934,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPad",
     "name": "iPad Pro M5",
     "specs": "256 GB · 13 polegadas · Wi‑Fi",
-    "price": 8634,
+    "price": 9442,
     "from": false,
     "options": "Space Black",
     "image": "./catalog/ipad.webp",
@@ -944,7 +951,8 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Space Black · Prateado",
     "image": "./catalog/ipad.webp",
     "details": "Novo e lacrado",
-    "badge": "M5"
+    "badge": "M5",
+    "unavailable": true
   },
   {
     "id": "ipad-pro-m5-1-tb-13-polegadas-wi-fi-76",
@@ -956,7 +964,8 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Space Black · Prateado",
     "image": "./catalog/ipad.webp",
     "details": "Novo e lacrado",
-    "badge": "M5"
+    "badge": "M5",
+    "unavailable": true
   },
   {
     "id": "ipad-pro-m5-256-gb-13-polegadas-wi-fi-cellular-77",
@@ -968,7 +977,8 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Space Black",
     "image": "./catalog/ipad.webp",
     "details": "Chip M5",
-    "badge": "M5"
+    "badge": "M5",
+    "unavailable": true
   },
   {
     "id": "ipad-pro-m5-1-tb-13-polegadas-wi-fi-cellular-78",
@@ -1006,7 +1016,8 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Space Black",
     "image": "./catalog/ipad.webp",
     "details": "Novo e lacrado",
-    "badge": "M5"
+    "badge": "M5",
+    "unavailable": true
   },
   {
     "id": "macbook-air-m5-16-gb-512-gb-15-polegadas-seminovo-81",
@@ -1051,9 +1062,9 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Mac",
     "name": "Mac mini M6",
     "specs": "16 GB / 256 GB",
-    "price": 6565,
-    "from": true,
-    "options": "Prateado · Natural Carbon",
+    "price": 6666,
+    "from": false,
+    "options": "Prateado",
     "image": "./catalog/mac.webp",
     "details": "",
     "badge": ""
@@ -1063,20 +1074,19 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Mac",
     "name": "Mac mini M6",
     "specs": "16 GB / 512 GB",
-    "price": 8787,
+    "price": 8533,
     "from": false,
     "options": "Prateado",
     "image": "./catalog/mac.webp",
     "details": "",
-    "badge": "",
-    "unavailable": true
+    "badge": ""
   },
   {
     "id": "macbook-neo-8-gb-256-gb-13-polegadas-85",
     "category": "Mac",
     "name": "MacBook Neo",
     "specs": "8 GB / 256 GB · 13 polegadas",
-    "price": 5200,
+    "price": 5252,
     "from": true,
     "options": "Amarelo · Azul · Prateado · Rosa",
     "image": "./catalog/mac.webp",
@@ -1088,7 +1098,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Mac",
     "name": "MacBook Neo",
     "specs": "8 GB / 512 GB · 13 polegadas",
-    "price": 5907,
+    "price": 5959,
     "from": true,
     "options": "Amarelo · Prateado · Rosa · Azul",
     "image": "./catalog/mac.webp",
@@ -1100,7 +1110,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Mac",
     "name": "MacBook Air M5",
     "specs": "16 GB / 512 GB · 13 polegadas",
-    "price": 8130,
+    "price": 8080,
     "from": true,
     "options": "Sky Blue · Starlight · Prateado · Midnight",
     "image": "./catalog/mac.webp",
@@ -1112,7 +1122,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Mac",
     "name": "MacBook Air M5",
     "specs": "24 GB / 1 TB · 13 polegadas",
-    "price": 13130,
+    "price": 13078,
     "from": true,
     "options": "Prateado · Starlight · Midnight · Sky Blue",
     "image": "./catalog/mac.webp",
@@ -1129,14 +1139,15 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Space Black",
     "image": "./catalog/mac.webp",
     "details": "Chip M4 Pro",
-    "badge": ""
+    "badge": "",
+    "unavailable": true
   },
   {
     "id": "macbook-pro-m5-16-gb-1-tb-14-polegadas-90",
     "category": "Mac",
     "name": "MacBook Pro M5",
     "specs": "16 GB / 1 TB · 14 polegadas",
-    "price": 13736,
+    "price": 13231,
     "from": true,
     "options": "Space Black · Prateado",
     "image": "./catalog/mac.webp",
@@ -1148,9 +1159,9 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Mac",
     "name": "MacBook Pro M5",
     "specs": "32 GB / 1 TB · 14 polegadas",
-    "price": 20249,
+    "price": 18533,
     "from": false,
-    "options": "Space Black",
+    "options": "Prateado",
     "image": "./catalog/mac.webp",
     "details": "Chip M5",
     "badge": "M5"
@@ -1160,7 +1171,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Mac",
     "name": "MacBook Pro M5 Pro",
     "specs": "24 GB / 1 TB · 14 polegadas",
-    "price": 18281,
+    "price": 17927,
     "from": false,
     "options": "Space Black · Prateado",
     "image": "./catalog/mac.webp",
@@ -1172,8 +1183,8 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Mac",
     "name": "MacBook Pro M5 Pro",
     "specs": "24 GB / 1 TB · 16 polegadas",
-    "price": 19845,
-    "from": true,
+    "price": 20148,
+    "from": false,
     "options": "Space Black · Prateado",
     "image": "./catalog/mac.webp",
     "details": "Chip M5 Pro",
@@ -1184,7 +1195,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Mac",
     "name": "MacBook Pro M5 Pro",
     "specs": "48 GB / 1 TB · 16 polegadas",
-    "price": 26410,
+    "price": 25957,
     "from": true,
     "options": "Space Black · Prateado",
     "image": "./catalog/mac.webp",
@@ -1201,14 +1212,15 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Prateado",
     "image": "./catalog/mac.webp",
     "details": "Chip M5 Max",
-    "badge": "M5 Max"
+    "badge": "M5 Max",
+    "unavailable": true
   },
   {
     "id": "macbook-pro-m5-max-36-gb-2-tb-16-polegadas-95",
     "category": "Mac",
     "name": "MacBook Pro M5 Max",
     "specs": "36 GB / 2 TB · 16 polegadas",
-    "price": 28430,
+    "price": 28482,
     "from": false,
     "options": "Space Black · Prateado",
     "image": "./catalog/mac.webp",
@@ -1246,7 +1258,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Mac",
     "name": "MacBook Air M5",
     "specs": "16 GB / 1 TB · 13 polegadas",
-    "price": 11058,
+    "price": 11159,
     "from": true,
     "options": "Sky Blue · Midnight · Starlight",
     "image": "./catalog/mac.webp",
@@ -1258,7 +1270,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Mac",
     "name": "MacBook Air M5",
     "specs": "16 GB / 512 GB · 15 polegadas",
-    "price": 9999,
+    "price": 9898,
     "from": true,
     "options": "Sky Blue · Prateado · Midnight · Starlight",
     "image": "./catalog/mac.webp",
@@ -1270,20 +1282,19 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Mac",
     "name": "MacBook Air M5",
     "specs": "16 GB / 1 TB · 15 polegadas",
-    "price": 11160,
+    "price": 12827,
     "from": false,
-    "options": "Midnight",
+    "options": "Prateado",
     "image": "./catalog/mac.webp",
     "details": "Chip M5",
-    "badge": "M5",
-    "unavailable": true
+    "badge": "M5"
   },
   {
     "id": "macbook-air-m5-24-gb-1-tb-15-polegadas-101",
     "category": "Mac",
     "name": "MacBook Air M5",
     "specs": "24 GB / 1 TB · 15 polegadas",
-    "price": 14694,
+    "price": 14089,
     "from": true,
     "options": "Midnight · Starlight · Prateado",
     "image": "./catalog/mac.webp",
@@ -1307,7 +1318,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Mac",
     "name": "iMac M4",
     "specs": "24 GB / 512 GB · 24 polegadas · 10C/10C",
-    "price": 18937,
+    "price": 18836,
     "from": false,
     "options": "Prateado · Verde · Azul",
     "image": "./catalog/mac.webp",
@@ -1319,13 +1330,12 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Mac",
     "name": "Mac mini M4",
     "specs": "16 GB / 256 GB · 10C/10C",
-    "price": 6312,
+    "price": 6110,
     "from": false,
     "options": "Prateado",
     "image": "./catalog/mac.webp",
     "details": "Modelo A3238",
-    "badge": "M4",
-    "unavailable": true
+    "badge": "M4"
   },
   {
     "id": "mac-mini-m4-pro-24-gb-512-gb-12c-16c-105",
@@ -1357,8 +1367,8 @@ export const catalogProducts: CatalogProduct[] = [
     "name": "Redmi Pad 2",
     "specs": "8 GB / 256 GB",
     "price": 1600,
-    "from": false,
-    "options": "Roxo · Cinza",
+    "from": true,
+    "options": "Roxo · Cinza · Verde · Preto",
     "image": "./catalog/xiaomi.webp",
     "details": "",
     "badge": ""
@@ -1506,26 +1516,24 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Xiaomi",
     "name": "Redmi Note 15 Pro",
     "specs": "8 GB / 512 GB · 5G",
-    "price": 2323,
-    "from": false,
-    "options": "Preto",
+    "price": 2333,
+    "from": true,
+    "options": "Preto · Azul · Prateado · Roxo",
     "image": "./catalog/xiaomi.webp",
     "details": "",
-    "badge": "",
-    "unavailable": true
+    "badge": ""
   },
   {
     "id": "redmi-note-15-pro-12-gb-512-gb-5g-120",
     "category": "Xiaomi",
     "name": "Redmi Note 15 Pro+",
     "specs": "12 GB / 512 GB · 5G",
-    "price": 2878,
+    "price": 2858,
     "from": false,
     "options": "Preto · Azul",
     "image": "./catalog/xiaomi.webp",
     "details": "",
-    "badge": "",
-    "unavailable": true
+    "badge": ""
   },
   {
     "id": "redmi-note-17-4-gb-128-gb-4g-601",
@@ -1545,8 +1553,8 @@ export const catalogProducts: CatalogProduct[] = [
     "name": "Redmi Note 17",
     "specs": "8 GB / 256 GB · 4G",
     "price": 1616,
-    "from": false,
-    "options": "Preto · Roxo",
+    "from": true,
+    "options": "Preto · Roxo · Azul · Verde",
     "image": "./catalog/xiaomi.webp",
     "details": "",
     "badge": ""
@@ -1556,22 +1564,21 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Xiaomi",
     "name": "Redmi Note 17 Pro",
     "specs": "8 GB / 256 GB · 5G",
-    "price": 2383,
+    "price": 2343,
     "from": false,
-    "options": "Preto · Roxo · Laranja · Azul",
+    "options": "Roxo · Laranja",
     "image": "./catalog/xiaomi.webp",
     "details": "",
-    "badge": "",
-    "unavailable": true
+    "badge": ""
   },
   {
     "id": "redmi-note-17-pro-max-8-gb-256-gb-5g-604",
     "category": "Xiaomi",
     "name": "Redmi Note 17 Pro Max",
     "specs": "8 GB / 256 GB · 5G",
-    "price": 2776,
-    "from": false,
-    "options": "Preto · Roxo · Verde",
+    "price": 2777,
+    "from": true,
+    "options": "Preto · Roxo · Verde · Branco",
     "image": "./catalog/xiaomi.webp",
     "details": "",
     "badge": ""
@@ -1581,9 +1588,9 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Xiaomi",
     "name": "POCO C71",
     "specs": "4 GB / 128 GB",
-    "price": 949,
+    "price": 919,
     "from": false,
-    "options": "Preto",
+    "options": "Preto · Azul · Dourado",
     "image": "./catalog/xiaomi.webp",
     "details": "",
     "badge": ""
@@ -1605,13 +1612,12 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Xiaomi",
     "name": "POCO C85",
     "specs": "6 GB / 128 GB",
-    "price": 1100,
-    "from": true,
-    "options": "Preto · Roxo",
+    "price": 1080,
+    "from": false,
+    "options": "Preto",
     "image": "./catalog/xiaomi.webp",
     "details": "",
-    "badge": "",
-    "unavailable": true
+    "badge": ""
   },
   {
     "id": "poco-c85-8-gb-256-gb-124",
@@ -1631,8 +1637,8 @@ export const catalogProducts: CatalogProduct[] = [
     "name": "POCO X8 Pro",
     "specs": "8 GB / 256 GB · 5G",
     "price": 2737,
-    "from": false,
-    "options": "Preto · Verde · Branco",
+    "from": true,
+    "options": "Preto · Verde · Branco · Amarelo",
     "image": "./catalog/xiaomi.webp",
     "details": "",
     "badge": ""
@@ -1642,9 +1648,9 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Xiaomi",
     "name": "POCO X8 Pro",
     "specs": "12 GB / 512 GB · 5G",
-    "price": 3030,
-    "from": false,
-    "options": "Preto · Verde · Branco",
+    "price": 2989,
+    "from": true,
+    "options": "Preto · Verde · Branco · Amarelo",
     "image": "./catalog/xiaomi.webp",
     "details": "",
     "badge": ""
@@ -1654,13 +1660,12 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Xiaomi",
     "name": "POCO X8 Pro Max",
     "specs": "12 GB / 256 GB · 5G",
-    "price": 3484,
+    "price": 3383,
     "from": false,
-    "options": "Azul",
+    "options": "Azul · Prateado · Preto · Laranja",
     "image": "./catalog/xiaomi.webp",
     "details": "",
-    "badge": "",
-    "unavailable": true
+    "badge": ""
   },
   {
     "id": "poco-x8-pro-max-12-gb-512-gb-5g-128",
@@ -1668,8 +1673,8 @@ export const catalogProducts: CatalogProduct[] = [
     "name": "POCO X8 Pro Max",
     "specs": "12 GB / 512 GB · 5G",
     "price": 3737,
-    "from": false,
-    "options": "Azul · Preto · Branco",
+    "from": true,
+    "options": "Azul · Preto · Branco · Laranja",
     "image": "./catalog/xiaomi.webp",
     "details": "",
     "badge": ""
@@ -1705,7 +1710,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones seminovos",
     "name": "iPhone 13",
     "specs": "128 GB · câmera com mancha",
-    "price": 1345,
+    "price": 1340,
     "from": false,
     "options": "Rosa",
     "image": "./products/iphone-13-pro.webp",
@@ -1766,9 +1771,9 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones seminovos",
     "name": "iPhone 13 Pro Max",
     "specs": "128 GB · versão EUA",
-    "price": 2750,
+    "price": 2680,
     "from": false,
-    "options": "Verde · Azul",
+    "options": "Dourado · Branco",
     "image": "./products/iphone-13-pro.webp",
     "details": "30 dias de garantia",
     "badge": "85–100% bateria"
@@ -1778,7 +1783,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones seminovos",
     "name": "iPhone 13 Pro Max",
     "specs": "256 GB · versão EUA",
-    "price": 2840,
+    "price": 2815,
     "from": false,
     "options": "Azul",
     "image": "./products/iphone-13-pro.webp",
@@ -1795,15 +1800,16 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Branco",
     "image": "./products/iphone-14-pro-max.webp",
     "details": "30 dias de garantia",
-    "badge": "100% bateria"
+    "badge": "100% bateria",
+    "unavailable": true
   },
   {
     "id": "iphone-14-128-gb-versao-eua-138",
     "category": "iPhones seminovos",
     "name": "iPhone 14",
     "specs": "128 GB · versão EUA",
-    "price": 1910,
-    "from": false,
+    "price": 1899,
+    "from": true,
     "options": "Preto · Azul · Roxo · Branco",
     "image": "./products/iphone-14-pro-max.webp",
     "details": "30 dias de garantia",
@@ -1814,9 +1820,9 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones seminovos",
     "name": "iPhone 14 Pro",
     "specs": "128 GB · bateria 100%",
-    "price": 2699,
+    "price": 2670,
     "from": false,
-    "options": "Dourado · Roxo · Branco · Preto",
+    "options": "Dourado · Roxo",
     "image": "./products/iphone-14-pro-max.webp",
     "details": "30 dias de garantia",
     "badge": "100% bateria"
@@ -1826,7 +1832,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones seminovos",
     "name": "iPhone 14 Pro",
     "specs": "128 GB · versão EUA",
-    "price": 2750,
+    "price": 2730,
     "from": false,
     "options": "Preto · Roxo",
     "image": "./products/iphone-14-pro-max.webp",
@@ -1838,9 +1844,9 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones seminovos",
     "name": "iPhone 14 Pro",
     "specs": "256 GB · versão EUA",
-    "price": 2999,
+    "price": 2980,
     "from": false,
-    "options": "Roxo · Dourado · Preto",
+    "options": "Roxo · Preto",
     "image": "./products/iphone-14-pro-max.webp",
     "details": "30 dias de garantia",
     "badge": "85–100% bateria"
@@ -1850,9 +1856,9 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones seminovos",
     "name": "iPhone 14 Pro Max",
     "specs": "128 GB · bateria 100%",
-    "price": 3050,
+    "price": 3010,
     "from": false,
-    "options": "Dourado · Roxo",
+    "options": "Roxo · Branco",
     "image": "./products/iphone-14-pro-max.webp",
     "details": "30 dias de garantia",
     "badge": "100% bateria"
@@ -1862,7 +1868,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones seminovos",
     "name": "iPhone 14 Pro Max",
     "specs": "128 GB · versão EUA",
-    "price": 3099,
+    "price": 3080,
     "from": false,
     "options": "Roxo · Preto",
     "image": "./products/iphone-14-pro-max.webp",
@@ -1874,8 +1880,8 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones seminovos",
     "name": "iPhone 15",
     "specs": "128 GB · versão EUA",
-    "price": 2599,
-    "from": false,
+    "price": 2580,
+    "from": true,
     "options": "Preto · Rosa · Azul · Verde",
     "image": "./products/iphone-15.webp",
     "details": "30 dias de garantia",
@@ -1912,7 +1918,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones seminovos",
     "name": "iPhone 15 Pro",
     "specs": "128 GB · versão EUA",
-    "price": 3250,
+    "price": 3260,
     "from": false,
     "options": "Azul · Preto · Natural",
     "image": "./products/iphone-15.webp",
@@ -1937,20 +1943,19 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones seminovos",
     "name": "iPhone 15 Pro",
     "specs": "256 GB · versão EUA",
-    "price": 3580,
+    "price": 3520,
     "from": false,
     "options": "Preto · Azul · Natural",
     "image": "./products/iphone-15.webp",
     "details": "30 dias de garantia",
-    "badge": "85–100% bateria",
-    "unavailable": true
+    "badge": "85–100% bateria"
   },
   {
     "id": "iphone-15-pro-max-256-gb-bateria-100-153",
     "category": "iPhones seminovos",
     "name": "iPhone 15 Pro Max",
     "specs": "256 GB · bateria 100%",
-    "price": 3799,
+    "price": 3830,
     "from": false,
     "options": "Natural · Preto · Branco · Azul",
     "image": "./products/iphone-15.webp",
@@ -1962,7 +1967,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones seminovos",
     "name": "iPhone 15 Pro Max",
     "specs": "256 GB · versão EUA",
-    "price": 3930,
+    "price": 3830,
     "from": false,
     "options": "Preto · Azul · Natural · Branco",
     "image": "./products/iphone-15.webp",
@@ -1974,7 +1979,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones seminovos",
     "name": "iPhone 16",
     "specs": "128 GB · versão EUA",
-    "price": 3620,
+    "price": 3530,
     "from": false,
     "options": "Preto · Azul · Verde · Rosa · Branco",
     "image": "./products/iphone-16.webp",
@@ -2012,8 +2017,8 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones seminovos",
     "name": "iPhone 16 Pro",
     "specs": "128 GB · versão EUA",
-    "price": 4040,
-    "from": false,
+    "price": 3880,
+    "from": true,
     "options": "Branco · Desert · Natural · Preto",
     "image": "./products/iphone-16-pro-max.webp",
     "details": "30 dias de garantia",
@@ -2037,8 +2042,8 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones seminovos",
     "name": "iPhone 16 Pro Max",
     "specs": "256 GB · versão EUA",
-    "price": 4820,
-    "from": false,
+    "price": 4799,
+    "from": true,
     "options": "Preto · Desert · Natural · Branco",
     "image": "./products/iphone-16-pro-max.webp",
     "details": "30 dias de garantia",
@@ -2062,7 +2067,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones seminovos",
     "name": "iPhone 16 Pro Max",
     "specs": "512 GB · versão EUA",
-    "price": 5520,
+    "price": 5499,
     "from": false,
     "options": "Preto",
     "image": "./products/iphone-16-pro-max.webp",
@@ -2074,9 +2079,9 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones seminovos",
     "name": "iPhone 17",
     "specs": "256 GB · versão EUA",
-    "price": 4650,
-    "from": false,
-    "options": "Verde · Lavanda · Azul · Preto",
+    "price": 4499,
+    "from": true,
+    "options": "Verde · Lavanda · Azul · Preto · Branco",
     "image": "./products/iphone-17.webp",
     "details": "30 dias de garantia",
     "badge": "85–100% bateria"
@@ -2098,7 +2103,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones seminovos",
     "name": "iPhone 17 Pro",
     "specs": "256 GB · versão EUA",
-    "price": 6399,
+    "price": 6199,
     "from": false,
     "options": "Laranja · Azul",
     "image": "./products/iphone-17-pro.webp",
@@ -2123,8 +2128,8 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones seminovos",
     "name": "iPhone 17 Pro Max",
     "specs": "256 GB · versão EUA",
-    "price": 6699,
-    "from": false,
+    "price": 6799,
+    "from": true,
     "options": "Laranja · Azul",
     "image": "./products/iphone-17-pro-max.webp",
     "details": "30 dias de garantia",
@@ -2135,20 +2140,19 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones seminovos",
     "name": "iPhone 17 Pro Max",
     "specs": "256 GB · versão EUA",
-    "price": 7399,
+    "price": 7040,
     "from": false,
     "options": "Prateado",
     "image": "./products/iphone-17-pro-max.webp",
     "details": "30 dias de garantia",
-    "badge": "85–100% bateria",
-    "unavailable": true
+    "badge": "85–100% bateria"
   },
   {
     "id": "iphone-17-pro-max-512-gb-versao-eua-165",
     "category": "iPhones seminovos",
     "name": "iPhone 17 Pro Max",
     "specs": "512 GB · versão EUA",
-    "price": 7380,
+    "price": 7330,
     "from": false,
     "options": "Laranja",
     "image": "./products/iphone-17-pro-max.webp",
@@ -2172,7 +2176,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones lacrados",
     "name": "iPhone 15",
     "specs": "128 GB · chip físico + eSIM",
-    "price": 3700,
+    "price": 3699,
     "from": false,
     "options": "Preto · Azul",
     "image": "./products/iphone-15.webp",
@@ -2209,9 +2213,9 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones lacrados",
     "name": "iPhone 16 Pro Max",
     "specs": "256 GB · eSIM",
-    "price": 6899,
+    "price": 6900,
     "from": false,
-    "options": "Desert",
+    "options": "Desert · Branco · Natural",
     "image": "./products/iphone-16-pro-max.webp",
     "details": "Novo e lacrado",
     "badge": "Lacrado"
@@ -2247,7 +2251,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones lacrados",
     "name": "iPhone 17",
     "specs": "256 GB · eSIM",
-    "price": 5300,
+    "price": 5350,
     "from": true,
     "options": "Azul · Branco · Roxo · Verde · Preto",
     "image": "./products/iphone-17.webp",
@@ -2261,7 +2265,7 @@ export const catalogProducts: CatalogProduct[] = [
     "specs": "256 GB · eSIM",
     "price": 5550,
     "from": true,
-    "options": "Preto · Dourado · Azul · Prateado",
+    "options": "Preto · Dourado",
     "image": "./products/iphone-17-air.webp",
     "details": "Novo e lacrado",
     "badge": "Lacrado"
@@ -2271,7 +2275,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones lacrados",
     "name": "iPhone 17 Pro",
     "specs": "256 GB · eSIM",
-    "price": 7200,
+    "price": 7250,
     "from": true,
     "options": "Laranja · Prateado",
     "image": "./products/iphone-17-pro.webp",
@@ -2283,7 +2287,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones lacrados",
     "name": "iPhone 17 Pro",
     "specs": "512 GB · eSIM",
-    "price": 8900,
+    "price": 8400,
     "from": true,
     "options": "Azul · Laranja · Prateado",
     "image": "./products/iphone-17-pro.webp",
@@ -2295,7 +2299,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones lacrados",
     "name": "iPhone 17 Pro Max",
     "specs": "256 GB · eSIM",
-    "price": 7499,
+    "price": 7350,
     "from": true,
     "options": "Laranja · Azul · Prateado",
     "image": "./products/iphone-17-pro-max.webp",
@@ -2325,14 +2329,15 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Laranja · Azul",
     "image": "./products/iphone-17-pro-max.webp",
     "details": "Novo e lacrado",
-    "badge": "Lacrado"
+    "badge": "Lacrado",
+    "unavailable": true
   },
   {
     "id": "iphone-18-pro-256-gb-esim-177",
     "category": "iPhones lacrados",
     "name": "iPhone 18 Pro",
     "specs": "256 GB · eSIM",
-    "price": 8150,
+    "price": 8100,
     "from": true,
     "options": "Glacial · Preto · Bordô · Prateado",
     "image": "./products/iphone-18-pro.webp",
@@ -2344,7 +2349,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones lacrados",
     "name": "iPhone 18 Pro",
     "specs": "512 GB · eSIM",
-    "price": 9699,
+    "price": 9650,
     "from": true,
     "options": "Glacial · Bordô · Prateado · Preto",
     "image": "./products/iphone-18-pro.webp",
@@ -2356,7 +2361,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones lacrados",
     "name": "iPhone 18 Pro",
     "specs": "1 TB · eSIM",
-    "price": 12150,
+    "price": 12200,
     "from": false,
     "options": "Glacial · Bordô",
     "image": "./products/iphone-18-pro.webp",
@@ -2368,7 +2373,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones lacrados",
     "name": "iPhone 18 Pro Max",
     "specs": "256 GB · eSIM",
-    "price": 8599,
+    "price": 8399,
     "from": true,
     "options": "Preto · Prateado · Glacial · Bordô",
     "image": "./products/iphone-18-pro-max.webp",
@@ -2380,8 +2385,8 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones lacrados",
     "name": "iPhone 18 Pro Max",
     "specs": "512 GB · eSIM",
-    "price": 10450,
-    "from": true,
+    "price": 10500,
+    "from": false,
     "options": "Preto · Bordô · Glacial · Prateado",
     "image": "./products/iphone-18-pro-max.webp",
     "details": "Novo e lacrado",
@@ -2409,7 +2414,8 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Glacial · Bordô",
     "image": "./products/iphone-18-pro-max.webp",
     "details": "Novo e lacrado",
-    "badge": "Lacrado"
+    "badge": "Lacrado",
+    "unavailable": true
   },
   {
     "id": "iphone-13-pro-128-gb-180",
@@ -2442,9 +2448,9 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones lacrados",
     "name": "iPhone 16",
     "specs": "128 GB · eSIM",
-    "price": 4450,
+    "price": 4550,
     "from": false,
-    "options": "Rosa · Branco · Preto · Verde",
+    "options": "Rosa",
     "image": "./products/iphone-16.webp",
     "details": "CPO · consulte a garantia disponível",
     "badge": "CPO"
@@ -2484,14 +2490,15 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Desert · Natural",
     "image": "./products/iphone-16-pro-max.webp",
     "details": "CPO · consulte a garantia disponível",
-    "badge": "CPO"
+    "badge": "CPO",
+    "unavailable": true
   },
   {
     "id": "iphone-duo-256-gb-esim-400",
     "category": "iPhones lacrados",
     "name": "iPhone Duo",
     "specs": "256 GB · eSIM",
-    "price": 14399,
+    "price": 14299,
     "from": true,
     "options": "Branco · Night Sky",
     "image": "./products/iphone-duo.webp",
@@ -2510,7 +2517,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones lacrados",
     "name": "iPhone Duo",
     "specs": "512 GB · eSIM",
-    "price": 15599,
+    "price": 15300,
     "from": false,
     "options": "Night Sky · Branco",
     "image": "./products/iphone-duo.webp",
@@ -2529,8 +2536,8 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones lacrados",
     "name": "iPhone Duo",
     "specs": "1 TB · eSIM",
-    "price": 21400,
-    "from": true,
+    "price": 21000,
+    "from": false,
     "options": "Branco · Night Sky",
     "image": "./products/iphone-duo.webp",
     "images": [
@@ -2548,7 +2555,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones lacrados",
     "name": "iPhone Duo",
     "specs": "2 TB · eSIM",
-    "price": 24900,
+    "price": 23700,
     "from": false,
     "options": "Branco · Night Sky",
     "image": "./products/iphone-duo.webp",
@@ -2615,7 +2622,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Mac",
     "name": "Mac Studio M5 Max",
     "specs": "36 GB / 512 GB · 18C CPU / 32C GPU",
-    "price": 22876,
+    "price": 22472,
     "from": false,
     "options": "Prateado",
     "image": "./catalog/mac.webp",
@@ -2639,9 +2646,9 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Mac",
     "name": "MacBook Pro M5",
     "specs": "24 GB / 1 TB · 14 polegadas",
-    "price": 17017,
+    "price": 18533,
     "from": false,
-    "options": "Space Black",
+    "options": "Prateado",
     "image": "./catalog/mac.webp",
     "details": "",
     "badge": ""
@@ -2651,8 +2658,8 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Mac",
     "name": "MacBook Pro M5 Pro",
     "specs": "24 GB / 2 TB · 14 polegadas",
-    "price": 19845,
-    "from": true,
+    "price": 17877,
+    "from": false,
     "options": "Prateado · Space Black",
     "image": "./catalog/mac.webp",
     "details": "",
@@ -2712,9 +2719,9 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Xiaomi",
     "name": "Redmi 17",
     "specs": "4 GB / 128 GB · 4G",
-    "price": 1191,
+    "price": 1161,
     "from": false,
-    "options": "Preto · Azul · Roxo",
+    "options": "Preto · Azul · Roxo · Verde",
     "image": "./catalog/xiaomi.webp",
     "details": "",
     "badge": ""
@@ -2749,8 +2756,8 @@ export const catalogProducts: CatalogProduct[] = [
     "name": "POCO C95 Pro",
     "specs": "8 GB / 256 GB",
     "price": 1469,
-    "from": false,
-    "options": "Preto · Roxo · Azul",
+    "from": true,
+    "options": "Preto · Roxo · Azul · Verde",
     "image": "./catalog/xiaomi.webp",
     "details": "",
     "badge": ""
@@ -2765,7 +2772,8 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Laranja",
     "image": "./products/iphone-17-pro-max.webp",
     "details": "Novo e lacrado",
-    "badge": "Lacrado"
+    "badge": "Lacrado",
+    "unavailable": true
   },
   {
     "id": "iphone-14-plus-128-gb-cpo-741",
@@ -2810,7 +2818,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones seminovos",
     "name": "iPhone 18 Pro Max",
     "specs": "512 GB · HSO",
-    "price": 10200,
+    "price": 10250,
     "from": false,
     "options": "Bordô",
     "image": "./products/iphone-18-pro-max.webp",
@@ -2835,7 +2843,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones seminovos",
     "name": "iPhone 17 Pro Max",
     "specs": "2 TB · HSO",
-    "price": 10750,
+    "price": 10950,
     "from": false,
     "options": "Branco",
     "image": "./products/iphone-17-pro-max.webp",
@@ -2847,7 +2855,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones seminovos",
     "name": "iPhone 17 Pro Max",
     "specs": "1 TB · HSO",
-    "price": 9200,
+    "price": 9350,
     "from": false,
     "options": "Branco",
     "image": "./products/iphone-17-pro-max.webp",
@@ -2871,8 +2879,8 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones seminovos",
     "name": "iPhone 17 Pro Max",
     "specs": "256 GB · HSO",
-    "price": 7150,
-    "from": false,
+    "price": 7100,
+    "from": true,
     "options": "Azul · Laranja",
     "image": "./products/iphone-17-pro-max.webp",
     "details": "Garantia Apple",
@@ -2901,7 +2909,8 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Azul · Dourado · Preto",
     "image": "./products/iphone-17-air.webp",
     "details": "Novo e lacrado",
-    "badge": "Lacrado"
+    "badge": "Lacrado",
+    "unavailable": true
   },
   {
     "id": "iphone-17-air-1-tb-esim-761",
@@ -2913,7 +2922,8 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Prateado · Azul",
     "image": "./products/iphone-17-air.webp",
     "details": "Novo e lacrado",
-    "badge": "Lacrado"
+    "badge": "Lacrado",
+    "unavailable": true
   },
   {
     "id": "iphone-15-512-gb-chip-f-sico-762",
@@ -2925,7 +2935,8 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Rosa · Amarelo · Verde",
     "image": "./products/iphone-15.webp",
     "details": "Novo e lacrado",
-    "badge": "Lacrado"
+    "badge": "Lacrado",
+    "unavailable": true
   },
   {
     "id": "iphone-18-pro-max-256-gb-chip-f-sico-763",
@@ -2937,7 +2948,8 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Glacial · Prateado · Preto · Bordô",
     "image": "./products/iphone-18-pro-max.webp",
     "details": "Novo e lacrado",
-    "badge": "Novo"
+    "badge": "Novo",
+    "unavailable": true
   },
   {
     "id": "iphone-18-pro-max-512-gb-chip-f-sico-764",
@@ -2949,7 +2961,8 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Glacial · Prateado · Bordô",
     "image": "./products/iphone-18-pro-max.webp",
     "details": "Novo e lacrado",
-    "badge": "Novo"
+    "badge": "Novo",
+    "unavailable": true
   },
   {
     "id": "iphone-17-pro-max-256-gb-chip-f-sico-765",
@@ -2961,14 +2974,15 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Azul · Laranja · Prateado",
     "image": "./products/iphone-17-pro-max.webp",
     "details": "Novo e lacrado",
-    "badge": "Lacrado"
+    "badge": "Lacrado",
+    "unavailable": true
   },
   {
     "id": "iphone-17-pro-max-512-gb-esim-766",
     "category": "iPhones lacrados",
     "name": "iPhone 17 Pro Max",
     "specs": "512 GB · eSIM",
-    "price": 8300,
+    "price": 8250,
     "from": true,
     "options": "Laranja · Prateado · Azul",
     "image": "./products/iphone-17-pro-max.webp",
@@ -2985,7 +2999,8 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Preto",
     "image": "./products/iphone-16-pro-max.webp",
     "details": "CPO · consulte a garantia disponível",
-    "badge": "CPO"
+    "badge": "CPO",
+    "unavailable": true
   },
   {
     "id": "iphone-16-pro-256-gb-768",
@@ -2997,16 +3012,17 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Desert",
     "image": "./products/iphone-16-pro-max.webp",
     "details": "CPO · consulte a garantia disponível",
-    "badge": "CPO"
+    "badge": "CPO",
+    "unavailable": true
   },
   {
     "id": "iphone-13-128-gb-769",
     "category": "iPhones lacrados",
     "name": "iPhone 13",
     "specs": "128 GB",
-    "price": 2999,
-    "from": false,
-    "options": "Preto",
+    "price": 3050,
+    "from": true,
+    "options": "Preto · Branco",
     "image": "./products/iphone-13-pro.webp",
     "details": "CPO · consulte a garantia disponível",
     "badge": "CPO"
@@ -3034,7 +3050,8 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Prateado · Rosa",
     "image": "./catalog/mac.webp",
     "details": "",
-    "badge": "M4"
+    "badge": "M4",
+    "unavailable": true
   },
   {
     "id": "macbook-pro-m4-pro-24-gb-512-gb-16-polegadas-772",
@@ -3046,7 +3063,8 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Space Black",
     "image": "./catalog/mac.webp",
     "details": "",
-    "badge": ""
+    "badge": "",
+    "unavailable": true
   },
   {
     "id": "macbook-pro-m4-pro-48-gb-1-tb-16-polegadas-773",
@@ -3058,7 +3076,8 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Space Black",
     "image": "./catalog/mac.webp",
     "details": "",
-    "badge": ""
+    "badge": "",
+    "unavailable": true
   },
   {
     "id": "ipad-a16-128-gb-wi-fi-cellular-774",
@@ -3070,7 +3089,8 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Rosa",
     "image": "./catalog/ipad.webp",
     "details": "",
-    "badge": ""
+    "badge": "",
+    "unavailable": true
   },
   {
     "id": "ipad-air-m3-128-gb-11-polegadas-wi-fi-cellular-775",
@@ -3082,7 +3102,8 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Azul",
     "image": "./catalog/ipad.webp",
     "details": "",
-    "badge": ""
+    "badge": "",
+    "unavailable": true
   },
   {
     "id": "ipad-air-m3-256-gb-11-polegadas-wi-fi-776",
@@ -3094,7 +3115,8 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Starlight · Azul · Roxo · Preto",
     "image": "./catalog/ipad.webp",
     "details": "",
-    "badge": ""
+    "badge": "",
+    "unavailable": true
   },
   {
     "id": "ipad-air-m3-256-gb-13-polegadas-wi-fi-777",
@@ -3106,7 +3128,8 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Preto",
     "image": "./catalog/ipad.webp",
     "details": "",
-    "badge": ""
+    "badge": "",
+    "unavailable": true
   },
   {
     "id": "ipad-air-m4-128-gb-11-polegadas-wi-fi-cellular-778",
@@ -3118,7 +3141,8 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Azul",
     "image": "./catalog/ipad.webp",
     "details": "",
-    "badge": ""
+    "badge": "",
+    "unavailable": true
   },
   {
     "id": "ipad-air-m4-256-gb-13-polegadas-wi-fi-cellular-779",
@@ -3130,7 +3154,8 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Starlight",
     "image": "./catalog/ipad.webp",
     "details": "",
-    "badge": ""
+    "badge": "",
+    "unavailable": true
   },
   {
     "id": "ipad-pro-m4-256-gb-11-polegadas-wi-fi-780",
@@ -3142,7 +3167,8 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Space Black · Prateado",
     "image": "./catalog/ipad.webp",
     "details": "",
-    "badge": ""
+    "badge": "",
+    "unavailable": true
   },
   {
     "id": "ipad-pro-m4-256-gb-13-polegadas-wi-fi-781",
@@ -3193,7 +3219,8 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Space Black",
     "image": "./catalog/ipad.webp",
     "details": "",
-    "badge": ""
+    "badge": "",
+    "unavailable": true
   },
   {
     "id": "ipad-pro-m5-512-gb-13-polegadas-wi-fi-cellular-785",
@@ -3205,14 +3232,15 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Space Black · Prateado",
     "image": "./catalog/ipad.webp",
     "details": "",
-    "badge": ""
+    "badge": "",
+    "unavailable": true
   },
   {
     "id": "apple-watch-se-3-40-mm-gps-cellular-786",
     "category": "Apple Watch",
     "name": "Apple Watch SE 3",
     "specs": "40 mm · GPS + Cellular",
-    "price": 2271,
+    "price": 1868,
     "from": false,
     "options": "Starlight",
     "image": "./catalog/watch.webp",
@@ -3242,7 +3270,8 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Midnight",
     "image": "./catalog/watch.webp",
     "details": "",
-    "badge": ""
+    "badge": "",
+    "unavailable": true
   },
   {
     "id": "apple-watch-se-2-44-mm-gps-cellular-789",
@@ -3254,7 +3283,8 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Midnight",
     "image": "./catalog/watch.webp",
     "details": "",
-    "badge": ""
+    "badge": "",
+    "unavailable": true
   },
   {
     "id": "apple-watch-series-10-46-mm-gps-790",
@@ -3292,14 +3322,15 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Preto · Natural",
     "image": "./catalog/watch.webp",
     "details": "",
-    "badge": ""
+    "badge": "",
+    "unavailable": true
   },
   {
     "id": "airpods-3-gera-o-anterior-793",
     "category": "Áudio",
     "name": "AirPods 3",
     "specs": "Geração anterior",
-    "price": 857,
+    "price": 747,
     "from": false,
     "options": "Branco",
     "image": "./catalog/airpods.webp",
@@ -3311,7 +3342,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Acessórios",
     "name": "Apple Pencil 2",
     "specs": "Caneta para iPad",
-    "price": 707,
+    "price": 757,
     "from": false,
     "options": "Branco",
     "image": "./catalog/mac.webp",
@@ -3328,16 +3359,17 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Branco · Preto",
     "image": "./catalog/mac.webp",
     "details": "",
-    "badge": ""
+    "badge": "",
+    "unavailable": true
   },
   {
     "id": "magic-keyboard-para-macbook-touch-id-e-teclado-num-rico-796",
     "category": "Acessórios",
     "name": "Magic Keyboard para MacBook",
     "specs": "Touch ID e teclado numérico",
-    "price": 2372,
+    "price": 1919,
     "from": false,
-    "options": "Branco · Preto",
+    "options": "Preto",
     "image": "./catalog/mac.webp",
     "details": "",
     "badge": ""
@@ -3352,14 +3384,15 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Branco",
     "image": "./catalog/mac.webp",
     "details": "",
-    "badge": ""
+    "badge": "",
+    "unavailable": true
   },
   {
     "id": "smart-keyboard-para-ipad-ipad-9-air-3-pro-3-gera-o-798",
     "category": "Acessórios",
     "name": "Smart Keyboard para iPad",
     "specs": "iPad 9 · Air 3 · Pro 3ª geração",
-    "price": 1160,
+    "price": 808,
     "from": false,
     "options": "Preto",
     "image": "./catalog/mac.webp",
@@ -3397,9 +3430,9 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Acessórios",
     "name": "Magic Mouse",
     "specs": "Lightning",
-    "price": 858,
+    "price": 707,
     "from": false,
-    "options": "Branco",
+    "options": "Preto",
     "image": "./catalog/mac.webp",
     "details": "",
     "badge": ""
@@ -3414,7 +3447,8 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Branco",
     "image": "./catalog/mac.webp",
     "details": "",
-    "badge": ""
+    "badge": "",
+    "unavailable": true
   },
   {
     "id": "starlink-mini-internet-via-sat-lite-803",
@@ -3457,7 +3491,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Xiaomi",
     "name": "Redmi 17",
     "specs": "4 GB / 256 GB · 4G",
-    "price": 1362,
+    "price": 1323,
     "from": false,
     "options": "Preto · Azul · Roxo · Verde",
     "image": "./catalog/xiaomi.webp",
@@ -3482,13 +3516,12 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Mac",
     "name": "MacBook Air M1",
     "specs": "8 GB / 256 GB · 13 polegadas · ativado",
-    "price": 5403,
+    "price": 4949,
     "from": false,
     "options": "Cinza-espacial",
     "image": "./catalog/mac.webp",
     "details": "Aparelho ativado",
-    "badge": "Ativado",
-    "unavailable": true
+    "badge": "Ativado"
   },
   {
     "id": "macbook-air-m1-8-gb-256-gb-13-polegadas-seminovo-813",
@@ -3508,52 +3541,48 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Acessórios",
     "name": "Magic Keyboard",
     "specs": "Sem teclado numérico · sem Touch ID (A1644)",
-    "price": 1010,
+    "price": 959,
     "from": false,
     "options": "Branco",
     "image": "./catalog/mac.webp",
     "details": "",
-    "badge": "",
-    "unavailable": true
+    "badge": ""
   },
   {
     "id": "magic-keyboard-folio-para-ipad-11-815",
     "category": "Acessórios",
     "name": "Magic Keyboard Folio para iPad",
     "specs": "iPad 11",
-    "price": 2171,
+    "price": 2070,
     "from": false,
     "options": "Branco",
     "image": "./catalog/mac.webp",
     "details": "",
-    "badge": "",
-    "unavailable": true
+    "badge": ""
   },
   {
     "id": "magic-keyboard-folio-para-ipad-10-816",
     "category": "Acessórios",
     "name": "Magic Keyboard Folio para iPad",
     "specs": "iPad 10",
-    "price": 2171,
+    "price": 2070,
     "from": false,
     "options": "Branco",
     "image": "./catalog/mac.webp",
     "details": "",
-    "badge": "",
-    "unavailable": true
+    "badge": ""
   },
   {
     "id": "cabo-carregador-apple-watch-original-817",
     "category": "Acessórios",
     "name": "Cabo carregador para Apple Watch",
     "specs": "Original",
-    "price": 353,
+    "price": 303,
     "from": false,
     "options": "Branco",
     "image": "./catalog/mac.webp",
     "details": "",
-    "badge": "",
-    "unavailable": true
+    "badge": ""
   },
   {
     "id": "iphone-17-pro-max-512-gb-chip-fisico-820",
@@ -3565,7 +3594,8 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Laranja · Azul",
     "image": "./products/iphone-17-pro-max.webp",
     "details": "Novo e lacrado",
-    "badge": "Lacrado"
+    "badge": "Lacrado",
+    "unavailable": true
   },
   {
     "id": "iphone-16e-128-gb-821",
@@ -3577,7 +3607,8 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Preto",
     "image": "./products/iphone-16.webp",
     "details": "Novo e lacrado",
-    "badge": "Lacrado"
+    "badge": "Lacrado",
+    "unavailable": true
   },
   {
     "id": "iphone-16-256-gb-cpo-822",
@@ -3589,14 +3620,15 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Branco",
     "image": "./products/iphone-16.webp",
     "details": "CPO · consulte a garantia disponível",
-    "badge": "CPO"
+    "badge": "CPO",
+    "unavailable": true
   },
   {
     "id": "iphone-14-pro-max-256-gb-versao-eua-823",
     "category": "iPhones seminovos",
     "name": "iPhone 14 Pro Max",
     "specs": "256 GB · versão EUA",
-    "price": 3380,
+    "price": 3250,
     "from": false,
     "options": "Roxo · Preto",
     "image": "./products/iphone-14-pro-max.webp",
@@ -3626,14 +3658,15 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Dourado",
     "image": "./catalog/ipad.webp",
     "details": "CPO · consulte a garantia disponível",
-    "badge": "CPO"
+    "badge": "CPO",
+    "unavailable": true
   },
   {
     "id": "apple-watch-ultra-3-49-mm-titanio-preto-826",
     "category": "Apple Watch",
     "name": "Apple Watch Ultra 3",
     "specs": "49 mm · titânio preto",
-    "price": 4695,
+    "price": 4545,
     "from": false,
     "options": "Preto",
     "image": "./catalog/watch.webp",
@@ -3662,14 +3695,15 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Branco · Rosa · Preto",
     "image": "./products/iphone-17e.webp",
     "details": "Novo e lacrado",
-    "badge": "Lacrado"
+    "badge": "Lacrado",
+    "unavailable": true
   },
   {
     "id": "iphone-14-pro-max-256-gb-bateria-100-832",
     "category": "iPhones seminovos",
     "name": "iPhone 14 Pro Max",
     "specs": "256 GB · bateria 100%",
-    "price": 3199,
+    "price": 3220,
     "from": false,
     "options": "Dourado · Branco",
     "image": "./products/iphone-14-pro-max.webp",
@@ -3911,13 +3945,12 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Mac",
     "name": "Mac Studio M4 Max",
     "specs": "36 GB / 512 GB",
-    "price": 20452,
+    "price": 20048,
     "from": false,
     "options": "Prateado",
     "image": "./catalog/mac.webp",
     "details": "Chip M4 Max",
-    "badge": "M4 Max",
-    "unavailable": true
+    "badge": "M4 Max"
   },
   {
     "id": "airpods-pro-2-geracao-anterior-853",
@@ -3950,13 +3983,12 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Xiaomi",
     "name": "Redmi Pad 2",
     "specs": "4 GB / 256 GB",
-    "price": 1434,
+    "price": 1403,
     "from": false,
     "options": "Verde · Cinza",
     "image": "./catalog/xiaomi.webp",
     "details": "",
-    "badge": "",
-    "unavailable": true
+    "badge": ""
   },
   {
     "id": "redmi-pad-2-6-gb-128-gb-901",
@@ -3968,47 +4000,43 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Roxo · Cinza",
     "image": "./catalog/xiaomi.webp",
     "details": "",
-    "badge": "",
-    "unavailable": true
+    "badge": ""
   },
   {
     "id": "redmi-pad-2-pro-6-gb-128-gb-902",
     "category": "Xiaomi",
     "name": "Redmi Pad 2 Pro",
     "specs": "6 GB / 128 GB",
-    "price": 1868,
-    "from": false,
-    "options": "Verde · Roxo · Prateado",
+    "price": 1858,
+    "from": true,
+    "options": "Verde · Roxo · Prateado · Cinza",
     "image": "./catalog/xiaomi.webp",
     "details": "",
-    "badge": "",
-    "unavailable": true
+    "badge": ""
   },
   {
     "id": "redmi-pad-2-pro-8-gb-256-gb-903",
     "category": "Xiaomi",
     "name": "Redmi Pad 2 Pro",
     "specs": "8 GB / 256 GB",
-    "price": 2131,
-    "from": true,
-    "options": "Roxo · Prateado",
+    "price": 2121,
+    "from": false,
+    "options": "Prateado · Cinza",
     "image": "./catalog/xiaomi.webp",
     "details": "",
-    "badge": "",
-    "unavailable": true
+    "badge": ""
   },
   {
     "id": "poco-pad-x1-8-gb-512-gb-904",
     "category": "Xiaomi",
     "name": "POCO Pad X1",
     "specs": "8 GB / 512 GB",
-    "price": 2424,
+    "price": 2373,
     "from": true,
     "options": "Cinza · Azul",
     "image": "./catalog/xiaomi.webp",
     "details": "",
-    "badge": "",
-    "unavailable": true
+    "badge": ""
   },
   {
     "id": "poco-pad-m1-8-gb-256-gb-905",
@@ -4020,34 +4048,31 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Cinza · Azul",
     "image": "./catalog/xiaomi.webp",
     "details": "",
-    "badge": "",
-    "unavailable": true
+    "badge": ""
   },
   {
     "id": "xiaomi-pad-7-8-gb-256-gb-906",
     "category": "Xiaomi",
     "name": "Xiaomi Pad 7",
     "specs": "8 GB / 256 GB",
-    "price": 2403,
+    "price": 2333,
     "from": true,
     "options": "Cinza · Azul · Verde",
     "image": "./catalog/xiaomi.webp",
     "details": "",
-    "badge": "",
-    "unavailable": true
+    "badge": ""
   },
   {
     "id": "xiaomi-pad-8-8-gb-256-gb-907",
     "category": "Xiaomi",
     "name": "Xiaomi Pad 8",
     "specs": "8 GB / 256 GB",
-    "price": 3040,
-    "from": false,
-    "options": "Azul · Verde",
+    "price": 3009,
+    "from": true,
+    "options": "Azul · Verde · Cinza",
     "image": "./catalog/xiaomi.webp",
     "details": "",
-    "badge": "",
-    "unavailable": true
+    "badge": ""
   },
   {
     "id": "xiaomi-pad-8-pro-8-gb-128-gb-908",
@@ -4067,13 +4092,12 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Xiaomi",
     "name": "Redmi 17",
     "specs": "4 GB / 128 GB · 5G",
-    "price": 1373,
+    "price": 1353,
     "from": false,
     "options": "Preto · Azul",
     "image": "./catalog/xiaomi.webp",
     "details": "",
-    "badge": "",
-    "unavailable": true
+    "badge": ""
   },
   {
     "id": "xiaomi-15t-pro-12-gb-256-gb-5g-910",
@@ -4085,8 +4109,7 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Cinza",
     "image": "./catalog/xiaomi.webp",
     "details": "",
-    "badge": "",
-    "unavailable": true
+    "badge": ""
   },
   {
     "id": "xiaomi-15-12-gb-512-gb-5g-leica-911",
@@ -4098,8 +4121,7 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Verde",
     "image": "./catalog/xiaomi.webp",
     "details": "",
-    "badge": "",
-    "unavailable": true
+    "badge": ""
   },
   {
     "id": "xiaomi-17t-12-gb-512-gb-5g-leica-912",
@@ -4111,8 +4133,7 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Roxo",
     "image": "./catalog/xiaomi.webp",
     "details": "",
-    "badge": "",
-    "unavailable": true
+    "badge": ""
   },
   {
     "id": "xiaomi-17-12-gb-512-gb-5g-leica-913",
@@ -4124,21 +4145,19 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Azul",
     "image": "./catalog/xiaomi.webp",
     "details": "",
-    "badge": "",
-    "unavailable": true
+    "badge": ""
   },
   {
     "id": "xiaomi-17-ultra-16-gb-512-gb-914",
     "category": "Xiaomi",
     "name": "Xiaomi 17 Ultra",
     "specs": "16 GB / 512 GB",
-    "price": 7777,
+    "price": 7726,
     "from": false,
-    "options": "Dourado",
+    "options": "Preto",
     "image": "./catalog/xiaomi.webp",
     "details": "",
-    "badge": "",
-    "unavailable": true
+    "badge": ""
   },
   {
     "id": "poco-c75-6-gb-128-gb-915",
@@ -4150,8 +4169,7 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Verde · Dourado",
     "image": "./catalog/xiaomi.webp",
     "details": "",
-    "badge": "",
-    "unavailable": true
+    "badge": ""
   },
   {
     "id": "poco-c75-8-gb-256-gb-916",
@@ -4159,64 +4177,59 @@ export const catalogProducts: CatalogProduct[] = [
     "name": "POCO C75",
     "specs": "8 GB / 256 GB",
     "price": 1151,
-    "from": false,
+    "from": true,
     "options": "Verde · Preto",
     "image": "./catalog/xiaomi.webp",
     "details": "",
-    "badge": "",
-    "unavailable": true
+    "badge": ""
   },
   {
     "id": "poco-c81-pro-4-gb-256-gb-917",
     "category": "Xiaomi",
     "name": "POCO C81 Pro",
     "specs": "4 GB / 256 GB",
-    "price": 1166,
-    "from": true,
-    "options": "Preto · Verde · Dourado · Azul",
+    "price": 1136,
+    "from": false,
+    "options": "Preto · Verde · Dourado",
     "image": "./catalog/xiaomi.webp",
     "details": "",
-    "badge": "",
-    "unavailable": true
+    "badge": ""
   },
   {
     "id": "poco-c95-pro-6-gb-128-gb-918",
     "category": "Xiaomi",
     "name": "POCO C95 Pro",
     "specs": "6 GB / 128 GB",
-    "price": 1363,
+    "price": 1343,
     "from": false,
     "options": "Preto · Verde",
     "image": "./catalog/xiaomi.webp",
     "details": "",
-    "badge": "",
-    "unavailable": true
+    "badge": ""
   },
   {
     "id": "poco-x8-8-gb-256-gb-5g-919",
     "category": "Xiaomi",
     "name": "POCO X8",
     "specs": "8 GB / 256 GB · 5G",
-    "price": 2262,
-    "from": false,
-    "options": "Preto · Branco · Laranja",
+    "price": 2201,
+    "from": true,
+    "options": "Branco · Laranja",
     "image": "./catalog/xiaomi.webp",
     "details": "",
-    "badge": "",
-    "unavailable": true
+    "badge": ""
   },
   {
     "id": "poco-x8-12-gb-256-gb-5g-920",
     "category": "Xiaomi",
     "name": "POCO X8",
     "specs": "12 GB / 256 GB · 5G",
-    "price": 2282,
-    "from": false,
-    "options": "Preto · Laranja",
+    "price": 2312,
+    "from": true,
+    "options": "Preto · Laranja · Branco",
     "image": "./catalog/xiaomi.webp",
     "details": "",
-    "badge": "",
-    "unavailable": true
+    "badge": ""
   },
   {
     "id": "poco-x8-12-gb-512-gb-5g-921",
@@ -4236,20 +4249,19 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Xiaomi",
     "name": "POCO X8 Pro",
     "specs": "8 GB / 512 GB · 5G",
-    "price": 3009,
+    "price": 2959,
     "from": false,
     "options": "Preto",
     "image": "./catalog/xiaomi.webp",
     "details": "",
-    "badge": "",
-    "unavailable": true
+    "badge": ""
   },
   {
     "id": "poco-f9-ultra-16-gb-1-tb-5g-923",
     "category": "Xiaomi",
     "name": "POCO F9 Ultra",
     "specs": "16 GB / 1 TB · 5G",
-    "price": 7171,
+    "price": 7120,
     "from": false,
     "options": "Preto",
     "image": "./catalog/xiaomi.webp",
@@ -4261,26 +4273,24 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Xiaomi",
     "name": "Redmi Note 15 Pro",
     "specs": "12 GB / 256 GB · 5G",
-    "price": 2353,
+    "price": 2333,
     "from": false,
-    "options": "Preto · Roxo",
+    "options": "Preto",
     "image": "./catalog/xiaomi.webp",
     "details": "",
-    "badge": "",
-    "unavailable": true
+    "badge": ""
   },
   {
     "id": "redmi-note-15-pro-8-gb-256-gb-5g-925",
     "category": "Xiaomi",
     "name": "Redmi Note 15 Pro+",
     "specs": "8 GB / 256 GB · 5G",
-    "price": 2454,
+    "price": 2403,
     "from": false,
     "options": "Azul · Preto",
     "image": "./catalog/xiaomi.webp",
     "details": "",
-    "badge": "",
-    "unavailable": true
+    "badge": ""
   },
   {
     "id": "redmi-note-15-pro-12-gb-256-gb-5g-926",
@@ -4292,21 +4302,19 @@ export const catalogProducts: CatalogProduct[] = [
     "options": "Preto · Azul",
     "image": "./catalog/xiaomi.webp",
     "details": "",
-    "badge": "",
-    "unavailable": true
+    "badge": ""
   },
   {
     "id": "redmi-note-17-pro-8-gb-512-gb-5g-927",
     "category": "Xiaomi",
     "name": "Redmi Note 17 Pro",
     "specs": "8 GB / 512 GB · 5G",
-    "price": 2706,
+    "price": 2636,
     "from": false,
-    "options": "Preto · Azul · Roxo · Laranja",
+    "options": "Preto · Azul · Laranja",
     "image": "./catalog/xiaomi.webp",
     "details": "",
-    "badge": "",
-    "unavailable": true
+    "badge": ""
   },
   {
     "id": "macbook-neo-8-gb-512-gb-certificado-928",
@@ -4325,7 +4333,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones lacrados",
     "name": "iPhone 17e",
     "specs": "512 GB",
-    "price": 4350,
+    "price": 4340,
     "from": false,
     "options": "Preto",
     "image": "./products/iphone-17e.webp",
@@ -4339,7 +4347,7 @@ export const catalogProducts: CatalogProduct[] = [
     "specs": "128 GB",
     "price": 5500,
     "from": true,
-    "options": "Azul · Preto · Branco · Rosa",
+    "options": "Azul · Preto · Branco · Rosa · Verde",
     "image": "./products/iphone-16.webp",
     "details": "Novo e lacrado",
     "badge": "Lacrado"
@@ -4349,7 +4357,7 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "iPhones lacrados",
     "name": "iPhone 18 Pro",
     "specs": "256 GB · chip físico",
-    "price": 8600,
+    "price": 8500,
     "from": false,
     "options": "Bordô",
     "image": "./products/iphone-18-pro.webp",
@@ -4373,9 +4381,9 @@ export const catalogProducts: CatalogProduct[] = [
     "category": "Xiaomi",
     "name": "POCO M8 Pro",
     "specs": "12 GB / 512 GB · 5G",
-    "price": 2434,
+    "price": 2413,
     "from": false,
-    "options": "Preto",
+    "options": "Preto · Prateado · Verde",
     "image": "./catalog/xiaomi.webp",
     "details": "",
     "badge": ""
@@ -4439,5 +4447,149 @@ export const catalogProducts: CatalogProduct[] = [
     "image": "./catalog/games.webp",
     "details": "",
     "badge": "Console"
+  },
+  {
+    "id": "iphone-17-256-gb-chip-fisico-esim-939",
+    "category": "iPhones lacrados",
+    "name": "iPhone 17",
+    "specs": "256 GB · chip físico + eSIM",
+    "price": 5200,
+    "from": true,
+    "options": "Verde · Branco · Preto · Azul · Roxo",
+    "image": "./products/iphone-17.webp",
+    "details": "Novo e lacrado",
+    "badge": "Lacrado"
+  },
+  {
+    "id": "iphone-14-128-gb-940",
+    "category": "iPhones lacrados",
+    "name": "iPhone 14",
+    "specs": "128 GB",
+    "price": 3400,
+    "from": true,
+    "options": "Preto · Branco",
+    "image": "./products/iphone-14-pro-max.webp",
+    "details": "CPO · consulte a garantia disponível",
+    "badge": "CPO"
+  },
+  {
+    "id": "iphone-17-air-256-gb-hso-941",
+    "category": "iPhones seminovos",
+    "name": "iPhone 17 Air",
+    "specs": "256 GB · HSO",
+    "price": 5000,
+    "from": false,
+    "options": "Preto",
+    "image": "./products/iphone-17-air.webp",
+    "details": "Garantia Apple",
+    "badge": "Garantia Apple"
+  },
+  {
+    "id": "iphone-17-pro-max-512-gb-asis-942",
+    "category": "iPhones seminovos",
+    "name": "iPhone 17 Pro Max",
+    "specs": "512 GB · ASIS",
+    "price": 7700,
+    "from": false,
+    "options": "Laranja",
+    "image": "./products/iphone-17-pro-max.webp",
+    "details": "3 meses de garantia pela loja",
+    "badge": "Seminovo"
+  },
+  {
+    "id": "apple-watch-series-11-42-mm-gps-cellular-943",
+    "category": "Apple Watch",
+    "name": "Apple Watch Series 11",
+    "specs": "42 mm · GPS + Cellular",
+    "price": 2727,
+    "from": false,
+    "options": "Rosa · Jet Black",
+    "image": "./catalog/watch.webp",
+    "details": "",
+    "badge": ""
+  },
+  {
+    "id": "apple-watch-series-11-46-mm-gps-cellular-944",
+    "category": "Apple Watch",
+    "name": "Apple Watch Series 11",
+    "specs": "46 mm · GPS + Cellular",
+    "price": 2979,
+    "from": false,
+    "options": "Jet Black",
+    "image": "./catalog/watch.webp",
+    "details": "",
+    "badge": ""
+  },
+  {
+    "id": "apple-watch-series-12-42-mm-gps-cellular-945",
+    "category": "Apple Watch",
+    "name": "Apple Watch Series 12",
+    "specs": "42 mm · GPS + Cellular",
+    "price": 3030,
+    "from": false,
+    "options": "Cinza · Light Gold · Jet Black",
+    "image": "./catalog/watch.webp",
+    "details": "",
+    "badge": ""
+  },
+  {
+    "id": "apple-watch-series-12-46-mm-gps-cellular-946",
+    "category": "Apple Watch",
+    "name": "Apple Watch Series 12",
+    "specs": "46 mm · GPS + Cellular",
+    "price": 3484,
+    "from": false,
+    "options": "Dark Bronze",
+    "image": "./catalog/watch.webp",
+    "details": "",
+    "badge": ""
+  },
+  {
+    "id": "poco-m8-8-gb-512-gb-5g-947",
+    "category": "Xiaomi",
+    "name": "POCO M8",
+    "specs": "8 GB / 512 GB · 5G",
+    "price": 1888,
+    "from": false,
+    "options": "Preto",
+    "image": "./catalog/xiaomi.webp",
+    "details": "",
+    "badge": ""
+  },
+  {
+    "id": "poco-x8s-12-gb-512-gb-5g-948",
+    "category": "Xiaomi",
+    "name": "POCO X8S",
+    "specs": "12 GB / 512 GB · 5G",
+    "price": 3120,
+    "from": true,
+    "options": "Verde · Azul · Prateado · Preto",
+    "image": "./catalog/xiaomi.webp",
+    "details": "",
+    "badge": ""
+  },
+  {
+    "id": "poco-x7-pro-12-gb-512-gb-5g-949",
+    "category": "Xiaomi",
+    "name": "POCO X7 Pro",
+    "specs": "12 GB / 512 GB · 5G",
+    "price": 2555,
+    "from": true,
+    "options": "Verde · Preto",
+    "image": "./catalog/xiaomi.webp",
+    "details": "",
+    "badge": ""
+  },
+  {
+    "id": "poco-m7-8-gb-256-gb-950",
+    "category": "Xiaomi",
+    "name": "POCO M7",
+    "specs": "8 GB / 256 GB",
+    "price": 1353,
+    "from": false,
+    "options": "Preto · Prateado · Azul",
+    "image": "./catalog/xiaomi.webp",
+    "details": "",
+    "badge": ""
   }
 ];
